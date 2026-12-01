@@ -1,0 +1,21 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test Tests/test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eyekon17/PROJEKT.git#anyanwumitchelle-250939"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Eyekon17/PROJEKT/issues"
+  },
+  "homepage": "https://github.com/Eyekon17/PROJEKT/tree/anyanwumitchelle-250939#readme"
+}
